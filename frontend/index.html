@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sistema Experto - Soporte Técnico</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="contenedor">
+      <header>
+        <h1>Sistema Experto de Diagnóstico PC & Red</h1>
+        <p>Motor lógico SWI-Prolog sincronizado dinámicamente con MySQL</p>
+      </header>
+
+      <section class="card">
+        <label for="equipo"><strong>Equipo / Identificador:</strong></label>
+        <input type="text" id="equipo" placeholder="Ej: PC-LAB-04" required />
+
+        <h3>Selecciona los síntomas observados:</h3>
+        <div id="lista-sintomas" class="grid-sintomas"></div>
+
+        <div class="acciones">
+          <button id="btn-diagnosticar">Diagnosticar Fallas</button>
+          <button id="btn-limpiar" class="btn-secundario">Limpiar</button>
+        </div>
+      </section>
+
+      <section id="resultado" class="oculto"></section>
+
+      <section class="card">
+        <h3>Historial Reciente</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Equipo</th>
+              <th>Diagnóstico</th>
+              <th>Gravedad</th>
+              <th>Fecha</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-historial"></tbody>
+        </table>
+      </section>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
